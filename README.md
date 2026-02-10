@@ -1,7 +1,12 @@
-# Sample Hardhat 3 Beta Project (minimal)
+# Домашняя работа №5
 
-This project has a minimal setup of Hardhat 3 Beta, without any plugins.
+## Содержание
+- Контракт AccessControlExample (роль админа и пользователя)
+- Контракт MyToken (ERC20 с поддержкой permit)
+- Тесты для обоих контрактов — все проходят
 
-## What's included?
+## Запуск
+```bash
+npm install
+npx hardhat test
 
-The project includes native support for TypeScript, Hardhat scripts, tasks, and support for Solidity compilation and tests.
